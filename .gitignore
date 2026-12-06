@@ -1,0 +1,12 @@
+# Ignore uploaded visitor photos
+uploads/*
+
+# Keep uploads folder in GitHub
+!uploads/.gitkeep
+
+# Ignore temporary files
+*.log
+*.tmp
+
+# Ignore editor settings
+.vscode/
